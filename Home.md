@@ -1,4 +1,4 @@
-The BenchBot in the OpenCV AI Spatial Competition.
+# **The BenchBot in the OpenCV AI Spatial Competition.**
 
 The BenchBot is a low-cost system for high-throughput phenotyping, that we are using nor for weed detection and biomass quantification. This system will improve techniques to inspect the fields and characterize weed populations.
 
