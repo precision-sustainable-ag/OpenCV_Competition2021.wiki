@@ -1,6 +1,6 @@
 # **The BenchBot in the OpenCV AI Spatial Competition.**
 
-The BenchBot is a low-cost system for high-throughput phenotyping, that we are using nor for weed detection and biomass quantification. This system will improve techniques to inspect the fields and characterize weed populations.
+The BenchBot is a low-cost system for high-throughput phenotyping, that we are using now for weed detection and biomass quantification. This system will improve techniques to inspect the fields and characterize weed populations.
 
 ![](https://lh4.googleusercontent.com/3YjEpMn1L-CZEi6R66ltg7DIMcnbYyY2JP5L7accRvI_ynf-Xcm1cVQEa84lrzLzLd0_-vsCWRv9cvFChxtprFyEmPiUv2qxzy7l3e7CxHzfMx36jrEkVKwEJcyh28xf_3IO2Wc)
 
