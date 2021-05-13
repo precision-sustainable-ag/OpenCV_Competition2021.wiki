@@ -22,7 +22,7 @@ Climate change is a reality and crop-weed competitive interaction needs to be st
 
   
 
-Our progress mad so far…
+Our progress made so far…
 
   
 
