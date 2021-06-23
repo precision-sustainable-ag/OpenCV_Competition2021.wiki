@@ -26,6 +26,7 @@ Morphological operations played an important role in removing unnecessary compon
 #### Foreground extraction and inspection
 Vegetation was extracted using the resulting denoised vegetation mask. Plant foregrounds that were too small, visually indistinguishable, or that appeared to contain more than one species were manually removed. The remaining foregrounds were then sorted by species.
 
+![](https://github.com/precision-sustainable-ag/OpenCV_Competition2021/blob/master/Automatic_Annotation/assets/opencv_2021_foregrounds.jpg)
 
 ## When
 Images were collected once for 6 weeks; the first two weeks were used for fine-tunning and calibration of BenchBot and Oak-D sensor platform, and the remaining weeks were used for the resulting foreground generation process. Each week, 100-200 images were be processed for foreground extraction and manual sorting.
