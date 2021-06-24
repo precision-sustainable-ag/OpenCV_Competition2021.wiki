@@ -36,6 +36,3 @@ Synthetic bench images were created by pasting pot midground on bench background
 
 ## When
 The synthetic bench dataset was developed after the 6-week image acquisition period. I slightly faster approach would eliminate the need to artificially create empty bench backgrounds by simply taking images of the bench before placing pots. This same approach could also be done with midgrounds by taking images of empty pots which thus eliminates the minor task of erasing vegetation. Pot midgrounds, however, would still need to be extracted by hand using GIMP. 
-
-## Where
-Much like the semi-automatic annotation system, synthetic bench dataset processed images from Maryland in Texas.
