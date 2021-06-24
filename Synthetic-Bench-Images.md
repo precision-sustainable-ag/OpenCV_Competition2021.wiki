@@ -20,17 +20,25 @@ _Pots_: Empty pot midgrounds were manually created also using GIMP. A total of 2
 <p align="center">
 <img width="300" height="305" src="https://github.com/precision-sustainable-ag/OpenCV_Competition2021/blob/master/Automatic_Annotation/assets/empty_pot_1.png"/> 
 
+<h1 align="center">Plant Foregrounds</h1>
+<p align="center">
 
+<img width="300" height="270" src="https://github.com/precision-sustainable-ag/OpenCV_Competition2021/blob/master/Automatic_Annotation/assets/cowpea.png">
+
+<img width="300" height="250" src="https://github.com/precision-sustainable-ag/OpenCV_Competition2021/blob/master/Automatic_Annotation/assets/grass.png">
+
+<img width="300" height="300" src="https://github.com/precision-sustainable-ag/OpenCV_Competition2021/blob/master/Automatic_Annotation/assets/horseweed.png">
+
+<br/><br/>
 Synthetic bench images were created by pasting pot midground on bench backgrounds and pasting a single plant foreground on the pot. For each growth stage, a random selection of plant foregrounds was selected. Foregrounds were centered on pots semi-randomly to replicate the differing patterns plant/pot overlap. Either 3 or 6 pot/plant pairs were used to replicate the differing pattern of image capture. Pots were also placed semi-randomly on the bench images.
 
 <h1 align="center">Real Bench Image</h1>
 <p align="center">
-
 <img width="800" height="533" src="https://github.com/precision-sustainable-ag/OpenCV_Competition2021/blob/master/Automatic_Annotation/assets/rgb_example.png">
 
 <h1 align="center">Synthetic Bench Image</h1>
 <p align="center">
-
+<br/>
 <img width="800" height="533" src="https://github.com/precision-sustainable-ag/OpenCV_Competition2021/blob/master/Automatic_Annotation/assets/synthetic_bench_1.png">
 
 
