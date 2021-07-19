@@ -42,10 +42,11 @@ collected_data
 ```
 
 
+## Plant cut-outs for synthetic data generation
+The synthetic data generation relied on cropped plant images. Based on the semi-unsupervised approach, these samples were cropped out with little human effort. The plant samples are separated into weeks and species to allow control of both growth stage and automatic annotation of the synthetic images. 
+
 ## Synthetic datasets for CNN model training
 The training of the final CNN model relied on two synthetic datasets (training and validation, respectively). These datasets both relied on the two synthetic image generation methods and were pooled into a combined training dataset for increased variability. The training dataset was used to train the pretrained DeepLabV3+ model. The validation dataset was used to estimate the expected trade-offs between model size, inference time, input resolution and accuracy (pixel accuracy and mIoU). Both synthetic datasets consists of rgb images and corresponding greyscale label images.
-
-
 
 
 
