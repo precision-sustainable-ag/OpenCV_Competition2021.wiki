@@ -44,3 +44,6 @@ collected_data
 ## Synthetic datasets for CNN model training
 A total of three synthetic datasets were used in this project. Two were used for CNN model training. The third was used for validating the expected trade-offs between model size, inference time, input resolution and accuracy (pixel accuracy and mIoU).
 
+[training_data](https://vision.eng.au.dk/?download=/data/oakd/2021/train.zip)
+
+[validation_data](https://vision.eng.au.dk/?download=/data/oakd/2021/val.zip)
