@@ -5,5 +5,6 @@ Using RGB images collected in a single day, structure from motion was used to pr
 
 ![cropped_ortho_example_rgb](https://user-images.githubusercontent.com/10809589/126051040-8bea69f6-0966-4d05-93dd-59bc9d1b24df.png)
 Figure 1. RGB visualization of the SfM orthomosaic.
+
 ![cropped_ortho_example_dem](https://user-images.githubusercontent.com/10809589/126051037-ea8fb1d2-5a10-47e1-8469-51ce77f3816d.png)
 Figure 2. Digital Elevation Model corresponding to the color image in figure 1. 
