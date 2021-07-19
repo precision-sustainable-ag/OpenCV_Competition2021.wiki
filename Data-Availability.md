@@ -52,8 +52,8 @@ The training of the final CNN model relied on two synthetic datasets (training a
 
 | Type | Content | Description | Download | Size |
 |------:|-------:|-------:|:-------:|-----:|
-|Images | Plant sample cut-outs | Cropped plant samples used for synthetic data creation | [download](https://vision.eng.au.dk/?download=/data/oakd/2021/plant_cut_outs.zip)| 0.1 GB|
-|Synthetic images | Annotated training data | Training dataset used to train the published CNN model | [download](https://vision.eng.au.dk/?download=/data/oakd/2021/train.zip)| 9.3 GB|
-|Synthetic images | Annotated validation data | Validation dataset used to compare trained models | [download](https://vision.eng.au.dk/?download=/data/oakd/2021/val.zip)| 8 MB|
-|Collected images| RGB and depth image pairs | Unannotated images from the benchbot | [download](https://vision.eng.au.dk/?download=/data/oakd/2021/collected_data.zip)| 105 GB|
-|Images| Annotated images | BBox-annotated images with corresponding biomass labels | [download](https://vision.eng.au.dk/?download=/data/oakd/2021/bbox_package.zip)| 2.4 GB|
+|Images | Plant sample cut-outs | Cropped plant samples used for synthetic data creation | [download](https://vision.eng.au.dk/?download=/data/oakd/2021/plant_cut_outs.zip)| 0.1GB|
+|Synthetic images | Annotated training data | Training dataset used to train the published CNN model | [download](https://vision.eng.au.dk/?download=/data/oakd/2021/train.zip)| 9.3GB|
+|Synthetic images | Annotated validation data | Validation dataset used to compare trained models | [download](https://vision.eng.au.dk/?download=/data/oakd/2021/val.zip)| 8MB|
+|Collected images| RGB and depth image pairs | Unannotated images from the benchbot | [download](https://vision.eng.au.dk/?download=/data/oakd/2021/collected_data.zip)| 105GB|
+|Images| Annotated images | BBox-annotated images with corresponding biomass labels | [download](https://vision.eng.au.dk/?download=/data/oakd/2021/bbox_package.zip)| 2.4GB|
