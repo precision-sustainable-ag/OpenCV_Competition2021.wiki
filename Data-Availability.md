@@ -41,7 +41,6 @@ collected_data
 └── ...
 ```
 
-[bbox_package](https://vision.eng.au.dk/?download=/data/oakd/2021/bbox_package.zip)
 
 ## Synthetic datasets for CNN model training
 A total of three synthetic datasets were used in this project. Two were used for CNN model training. The third was used for validating the expected trade-offs between model size, inference time, input resolution and accuracy (pixel accuracy and mIoU).
@@ -56,4 +55,4 @@ A total of three synthetic datasets were used in this project. Two were used for
 |Synthetic images | Annotated training data | Training dataset used to train the published CNN model | [download](https://vision.eng.au.dk/?download=/data/oakd/2021/train.zip)|
 |Synthetic images | Annotated validation data | Validation dataset used to compare trained models | [download](https://vision.eng.au.dk/?download=/data/oakd/2021/val.zip)|
 |Collected images| RGB and depth image pairs | Unannotated images from the benchbot | [download](https://vision.eng.au.dk/?download=/data/oakd/2021/collected_data.zip)|
-|Collected images| RGB and depth image pairs | Unannotated images from the benchbot | [download](https://vision.eng.au.dk/?download=/data/oakd/2021/collected_data.zip)|
+|Images| Hand-annotated images | BBox-annotated images for biomass modeling | [download](https://vision.eng.au.dk/?download=/data/oakd/2021/bbox_package.zip)|
