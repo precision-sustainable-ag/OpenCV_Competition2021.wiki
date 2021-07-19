@@ -1,6 +1,6 @@
 # Data Availability
 
-Due to the nature of this project, multiple sources of data have been used. These datasets are available for download below. They can be separated into either RGB and stereovision images of real plants, or synthetic datasets for CNN model training.
+Due to the nature of this project, multiple sources of data have been used. These datasets are available for download below.
 
 ## Collected RGB and Stereovision images
 ## BenchBot Output Data Structure
@@ -43,7 +43,7 @@ collected_data
 
 
 ## Synthetic datasets for CNN model training
-A total of three synthetic datasets were used in this project. Two were used for CNN model training. The third was used for validating the expected trade-offs between model size, inference time, input resolution and accuracy (pixel accuracy and mIoU).
+The training of the final CNN model relied on two synthetic datasets (training and validation, respectively). These datasets both relied on the two synthetic image generation methods and were pooled into a combined training dataset for increased variability. The training dataset was used to train the pretrained DeepLabV3+ model. The validation dataset was used to estimate the expected trade-offs between model size, inference time, input resolution and accuracy (pixel accuracy and mIoU). Both synthetic datasets consists of rgb images and corresponding greyscale label images.
 
 
 
