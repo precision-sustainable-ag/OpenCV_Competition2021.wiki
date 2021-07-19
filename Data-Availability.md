@@ -3,6 +3,7 @@
 Due to the nature of this project, multiple sources of data have been used. These datasets are available for download below. They can be separated into either RGB and stereovision images of real plants, or synthetic datasets for CNN model training.
 
 ## Collected RGB and Stereovision images
+[collected_Data](https://vision.eng.au.dk/?download=/data/oakd/2021/collected_data.zip)
 ## BenchBot Output Data Structure
 ```
 collected_data
@@ -41,9 +42,16 @@ collected_data
 └── ...
 ```
 
+[bbox_package](https://vision.eng.au.dk/?download=/data/oakd/2021/bbox_package.zip)
+
 ## Synthetic datasets for CNN model training
 A total of three synthetic datasets were used in this project. Two were used for CNN model training. The third was used for validating the expected trade-offs between model size, inference time, input resolution and accuracy (pixel accuracy and mIoU).
 
-[training_data](https://vision.eng.au.dk/?download=/data/oakd/2021/train.zip)
 
-[validation_data](https://vision.eng.au.dk/?download=/data/oakd/2021/val.zip)
+
+
+
+| Type | Content | Description | Download link |
+|------:|-------:|-------:|:-------:|
+|Synthetic images | Training data | Training dataset used to train the published CNN model | [download](https://vision.eng.au.dk/?download=/data/oakd/2021/train.zip)|
+|Synthetic images | Validation data | Validation dataset used to compare trained models | [download](https://vision.eng.au.dk/?download=/data/oakd/2021/val.zip)|
